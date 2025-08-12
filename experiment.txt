@@ -1,0 +1,6 @@
+        phi-rethink  phi+qwen qwen-rethink  phi   qwen  deepseek_V3  phi+qwen+deepseek_V3
+gsm8k       0.98        0.96                       0.94                     0.99
+asdiv                               0.96           0.94                     0.98
+MAWPS                                              0.99
+SVAMP                                              0.90                     0.93
+Hot
